@@ -10,3 +10,12 @@ msgstr "RIER"
 
 msgid "plugins.themes.rier.description"
 msgstr "Thème institutionnel de la Revue internationale des études et de la recherche. Thème enfant du thème par défaut."
+
+msgid "plugins.themes.rier.option.festiveSeason.label"
+msgstr "Bandeau festif de fin d’année"
+
+msgid "plugins.themes.rier.option.festiveSeason.description"
+msgstr "Affiche sur l’accueil le bandeau interactif (bulles et sapin). Désactivé par défaut pour un rendu académique sobre."
+
+msgid "plugins.themes.rier.option.festiveSeason.option"
+msgstr "Activer le bandeau festif sur la page d’accueil"

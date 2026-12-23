@@ -32,6 +32,7 @@
 		</div>
 	</section>
 
+	{if $activeTheme && $activeTheme->getOption('festiveSeason')}
 	<section class="rier-yearclose" aria-labelledby="rier-yearclose-title" data-rier-festive>
 		<div class="rier-yearclose-glow" aria-hidden="true"></div>
 		<div class="rier-festive" aria-hidden="true">
@@ -99,6 +100,7 @@
 			</aside>
 		</div>
 	</section>
+	{/if}
 
 	<section class="rier-facts" aria-label="Informations scientifiques">
 		<h2>Revue scientifique internationale</h2>

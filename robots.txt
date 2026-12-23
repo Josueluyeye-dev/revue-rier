@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /cache/
+Disallow: /index.php/*/management
+Disallow: /index.php/*/dashboard
+Disallow: /index.php/*/login
+Disallow: /index.php/*/user/register
+

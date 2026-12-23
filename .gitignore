@@ -1,0 +1,25 @@
+# Configuration locale (mots de passe, clés)
+config.inc.php
+
+# Cache OJS
+/cache/
+
+# Fichiers privés / journaux d'exécution
+/ojs-files-rier/scheduledTaskLogs/
+/ojs-files-rier/usageStats/
+/ojs-files-rier/temp/
+
+# Dumps et sauvegardes
+*.sql
+*.sql.gz
+/backup/
+/backups/
+
+# Dépendances Node (si présentes)
+/node_modules/
+/lib/pkp/tools/buildjs/node_modules/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log

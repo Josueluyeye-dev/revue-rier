@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: openid\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.openid.name"
+msgstr "Authentification OpenID"
+
+msgid "plugins.generic.openid.description"
+msgstr "Permet la connexion et l’inscription via des fournisseurs OpenID (Google, ORCID, Microsoft, Apple)."
+
+msgid "plugins.generic.openid.select.provider"
+msgstr "Connexion"
+
+msgid "plugins.generic.openid.select.legacy"
+msgstr "Se connecter avec votre compte {$journalName}"
+
+msgid "plugins.generic.openid.select.provider.help"
+msgstr "Se connecter ou s’inscrire avec :"
+
+msgid "plugins.generic.openid.select.provider.custom"
+msgstr "Continuer avec le fournisseur personnalisé"
+
+msgid "plugins.generic.openid.select.provider.orcid"
+msgstr "Continuer avec ORCID"
+
+msgid "plugins.generic.openid.select.provider.google"
+msgstr "Continuer avec Google"
+
+msgid "plugins.generic.openid.select.provider.microsoft"
+msgstr "Continuer avec Microsoft"
+
+msgid "plugins.generic.openid.select.provider.apple"
+msgstr "Continuer avec Apple"
+
+msgid "plugins.generic.openid.select.provider.legacyRegister"
+msgstr "Créer un compte"
+
+msgid "plugins.generic.openid.error.legacy.link"
+msgstr "Les gestionnaires peuvent se connecter via ce <a href=\"{$legacyLoginUrl}\">lien</a> pour résoudre le problème."
+
+msgid "plugins.generic.openid.settings.error"
+msgstr "La configuration OpenID est incomplète. Contactez l’administration du site."
+
+msgid "plugins.generic.openid.error.openid.connect.desc.data"
+msgstr "<strong>La connexion Google n’a pas pu aboutir.</strong><br />Réessayez depuis cette page. Si le problème continue, <a href='mailto:{$supportEmail}'>contactez le support</a>."
+
+msgid "plugins.generic.openid.error.openid.connect.desc.key"
+msgstr "<strong>La vérification de votre session Google a échoué.</strong><br />Réessayez dans un instant. Si le problème continue, <a href='mailto:{$supportEmail}'>contactez le support</a>."
+
+msgid "plugins.generic.openid.error.openid.cert.desc"
+msgstr "<strong>Impossible de valider vos informations Google.</strong><br />Réessayez, ou <a href='mailto:{$supportEmail}'>contactez le support</a>."
+
+msgid "plugins.generic.openid.error.openid.api.returned"
+msgstr "<strong>Google a refusé la connexion.</strong><br />Réessayez, ou <a href='mailto:{$supportEmail}'>contactez le support</a>."
+
+msgid "plugins.generic.openid.error.openid.disabled.without"
+msgstr "<strong>Ce compte est désactivé.</strong><br /><a href='mailto:{$supportEmail}'>Contactez le support</a> pour le réactiver."
+
+msgid "plugins.generic.openid.error.openid.disabled.with"
+msgstr "<strong>Ce compte est désactivé pour le motif suivant :</strong>"
+
+msgid "plugins.generic.openid.step2.title"
+msgstr "Finaliser la connexion"
+
+msgid "plugins.generic.openid.step2.headline"
+msgstr "Avez-vous déjà un compte sur {$journalName} ?"
+
+msgid "plugins.generic.openid.step2.help"
+msgstr "Des informations complémentaires sont nécessaires pour vous inscrire à {$journalName} :"
+
+msgid "plugins.generic.openid.step2.choice.no"
+msgstr "Non, je crée un compte sur {$journalName}."
+
+msgid "plugins.generic.openid.step2.choice.yes"
+msgstr "Oui, j’ai déjà un compte."
+
+msgid "plugins.generic.openid.step2.complete"
+msgstr "Vérifiez vos informations et complétez les champs manquants"
+
+msgid "plugins.generic.openid.step2.complete.btn"
+msgstr "Créer mon compte"
+
+msgid "plugins.generic.openid.step2.connect"
+msgstr "Connectez-vous à votre compte {$journalName}.<br />Vos informations seront mises à jour automatiquement."
+
+msgid "plugins.generic.openid.step2.connect.username"
+msgstr "Identifiant ou courriel"
+
+msgid "plugins.generic.openid.step2.connect.btn"
+msgstr "Connecter les comptes"
+
+msgid "plugins.generic.openid.step2.headline.siteNameMissing"
+msgstr "Avez-vous déjà un compte ?"
+
+msgid "plugins.generic.openid.step2.choice.no.siteNameMissing"
+msgstr "Non, je crée un nouveau compte."
+
+msgid "plugins.generic.openid.step2.help.siteNameMissing"
+msgstr "Des informations complémentaires sont nécessaires pour finaliser l’inscription :"
+
+msgid "plugins.generic.openid.step2.connect.siteNameMissing"
+msgstr "Connectez-vous à votre compte existant.<br />Vos informations seront mises à jour automatiquement."
+
+msgid "plugins.generic.openid.form.error.username.required"
+msgstr "L’identifiant est obligatoire."
+
+msgid "plugins.generic.openid.form.error.usernameExists"
+msgstr "Cet identifiant existe déjà."
+
+msgid "plugins.generic.openid.form.error.givenName.required"
+msgstr "Le prénom est obligatoire."
+
+msgid "plugins.generic.openid.form.error.familyName.required"
+msgstr "Le nom est obligatoire."
+
+msgid "plugins.generic.openid.form.error.country.required"
+msgstr "Le pays est obligatoire."
+
+msgid "plugins.generic.openid.form.error.affiliation.required"
+msgstr "L’affiliation est obligatoire."
+
+msgid "plugins.generic.openid.form.error.email.required"
+msgstr "Le courriel est obligatoire."
+
+msgid "plugins.generic.openid.form.error.emailExists"
+msgstr "Ce courriel existe déjà. Connectez-vous plutôt à votre compte existant."
+
+msgid "plugins.generic.openid.form.error.privacyConsent.required"
+msgstr "Vous devez accepter la déclaration de confidentialité."
+
+msgid "plugins.generic.openid.form.error.usernameOrEmail.required"
+msgstr "L’identifiant ou le courriel est obligatoire."
+
+msgid "plugins.generic.openid.form.error.password.required"
+msgstr "Le mot de passe est obligatoire."
+
+msgid "plugins.generic.openid.form.error.user.not.found"
+msgstr "Aucun compte ne correspond à ces identifiants."
+
+msgid "plugins.generic.openid.form.error.user.disabled"
+msgstr "Ce compte est désactivé. Contactez l’administration."
+
+msgid "plugins.generic.openid.form.error.user.mustChangePassword"
+msgstr "Ce compte doit d’abord changer de mot de passe avant d’être lié à Google."
+
+msgid "plugins.generic.openid.form.error.invalid.credentials"
+msgstr "Le mot de passe est incorrect."
+
+msgid "plugins.generic.openid.form.error.invalid"
+msgstr "Le formulaire contient des erreurs. Vérifiez les champs."

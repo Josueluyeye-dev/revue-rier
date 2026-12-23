@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.rier.name"
+msgstr "RIER"
+
+msgid "plugins.themes.rier.description"
+msgstr "Thème institutionnel de la Revue internationale des études et de la recherche. Thème enfant du thème par défaut."

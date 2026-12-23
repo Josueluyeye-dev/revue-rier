@@ -38,7 +38,13 @@
 			</li>
 		{/if}
 		<li class="current" aria-current="page">
-			<span aria-current="page">Article</span>
+			{if $currentTitle}
+				<span aria-current="page">{$currentTitle|escape}</span>
+			{elseif $currentTitleKey}
+				<span aria-current="page">{translate key=$currentTitleKey}</span>
+			{else}
+				<span aria-current="page">Article</span>
+			{/if}
 		</li>
 	</ol>
 </nav>

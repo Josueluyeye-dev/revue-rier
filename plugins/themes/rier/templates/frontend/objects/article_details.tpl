@@ -219,6 +219,16 @@
 				</section>
 			{/if}
 
+			{* Texte intégral des conditions de licence (colonne principale, lecture confortable) *}
+			{if $currentContext->getLocalizedData('licenseTerms')}
+				<section class="item rier-license-main" id="rier-license-terms">
+					<h2 class="label">{translate key="submission.license"}</h2>
+					<div class="value rier-license-terms">
+						{$currentContext->getLocalizedData('licenseTerms')}
+					</div>
+				</section>
+			{/if}
+
 			{call_hook name="Templates::Article::Main"}
 
 			{* Usage statistics chart *}
@@ -442,18 +452,18 @@
 				{/if}
 			{/foreach}
 
-			{* Licensing info *}
-			{if $currentContext->getLocalizedData('licenseTerms') || $publication->getData('licenseUrl')}
-				<div class="item copyright">
+			{* Licence (badge + lien compacts dans la colonne latérale) *}
+			{if $publication->getData('licenseUrl')}
+				<div class="item copyright rier-license-aside">
 					<h2 class="label">
 						{translate key="submission.license"}
 					</h2>
-					{if $publication->getData('licenseUrl')}
+					<div class="value">
 						{if $ccLicenseBadge}
 							{if $publication->getLocalizedData('copyrightHolder')}
-								<p>{translate key="submission.copyrightStatement" copyrightHolder=$publication->getLocalizedData('copyrightHolder') copyrightYear=$publication->getData('copyrightYear')}</p>
+								<p class="rier-license-copy">{translate key="submission.copyrightStatement" copyrightHolder=$publication->getLocalizedData('copyrightHolder') copyrightYear=$publication->getData('copyrightYear')}</p>
 							{/if}
-							{$ccLicenseBadge}
+							<div class="rier-license-badge">{$ccLicenseBadge}</div>
 						{else}
 							<a href="{$publication->getData('licenseUrl')|escape}" class="copyright">
 								{if $publication->getLocalizedData('copyrightHolder')}
@@ -463,8 +473,12 @@
 								{/if}
 							</a>
 						{/if}
-					{/if}
-					{$currentContext->getLocalizedData('licenseTerms')}
+						{if $currentContext->getLocalizedData('licenseTerms')}
+							<p class="rier-license-aside-note">
+								<a class="rier-text-link" href="#rier-license-terms">Lire les conditions de licence</a>
+							</p>
+						{/if}
+					</div>
 				</div>
 			{/if}
 

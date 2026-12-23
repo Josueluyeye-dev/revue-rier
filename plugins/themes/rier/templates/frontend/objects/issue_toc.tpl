@@ -48,6 +48,9 @@
 
 		{* Description, identifiants et date *}
 		<div class="rier-issue-intro">
+		{if $issue->getIssueSeries()}
+			<p class="rier-issue-ident">{$issue->getIssueSeries()|escape}</p>
+		{/if}
 		{if $issue->hasDescription()}
 			<div class="description">
 				{$issue->getLocalizedDescription()|strip_unsafe_html}
@@ -135,7 +138,7 @@
 			<ul class="cmp_article_list articles">
 				{foreach from=$section.articles item=article}
 					<li>
-						{include file="frontend/objects/article_summary.tpl" heading=$articleHeading}
+						{include file="frontend/objects/article_summary.tpl" heading=$articleHeading truncateAbstract=true}
 					</li>
 				{/foreach}
 			</ul>

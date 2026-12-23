@@ -108,7 +108,7 @@
 	{/if}
 
 	{if $publication->getLocalizedData('abstract')}
-		<div class="rier-summary">
+		<div class="rier-summary{if $truncateAbstract} rier-summary--clamp{/if}">
 			{$publication->getLocalizedData('abstract')|strip_unsafe_html}
 		</div>
 	{/if}

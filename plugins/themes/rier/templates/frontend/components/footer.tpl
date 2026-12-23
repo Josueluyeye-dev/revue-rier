@@ -40,16 +40,18 @@
 		<nav aria-label="Navigation du pied de page">
 			<ul class="rier-footer-links">
 				<li><a href="{url page="index" router=PKP\core\PKPApplication::ROUTE_PAGE}">Accueil</a></li>
-				<li><a href="{url page="rier" op="articles" router=PKP\core\PKPApplication::ROUTE_PAGE}">Articles</a></li>
+				<li><a href="{url page="about" router=PKP\core\PKPApplication::ROUTE_PAGE}">À propos</a></li>
 				<li><a href="{url page="issue" op="archive" router=PKP\core\PKPApplication::ROUTE_PAGE}">Numéros</a></li>
+				<li><a href="{url page="rier" op="articles" router=PKP\core\PKPApplication::ROUTE_PAGE}">Articles</a></li>
 				<li><a href="{url page="about" op="submissions" router=PKP\core\PKPApplication::ROUTE_PAGE}">Soumettre</a></li>
 			</ul>
 		</nav>
 		<nav aria-label="Informations de la revue">
 			<ul class="rier-footer-links">
-				<li><a href="{url page="rier" op="processus" router=PKP\core\PKPApplication::ROUTE_PAGE}">Processus</a></li>
+				<li><a href="{url page="rier" op="comiteScientifique" router=PKP\core\PKPApplication::ROUTE_PAGE}">Comité scientifique</a></li>
+				<li><a href="{url page="about" op="editorialMasthead" router=PKP\core\PKPApplication::ROUTE_PAGE}">Comité éditorial</a></li>
 				<li><a href="{url page="rier" op="politiques" router=PKP\core\PKPApplication::ROUTE_PAGE}">Politiques</a></li>
-				<li><a href="{url page="rier" op="comiteScientifique" router=PKP\core\PKPApplication::ROUTE_PAGE}">Comité</a></li>
+				<li><a href="{url page="rier" op="processus" router=PKP\core\PKPApplication::ROUTE_PAGE}">Processus</a></li>
 				{if $isUserLoggedIn}
 					<li><a href="{url page="rier" op="attestations" router=PKP\core\PKPApplication::ROUTE_PAGE}">Attestations</a></li>
 				{/if}

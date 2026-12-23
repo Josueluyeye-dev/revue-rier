@@ -14,11 +14,16 @@
 				<li>
 					<h2><a href="{$rierArticle.url|escape}">{$rierArticle.title|strip_unsafe_html}</a></h2>
 					{if $rierArticle.authors}
-						<p class="rier-meta">
-							{foreach from=$rierArticle.authors item=rierAuthor name=rierAuthors}
-								{$rierAuthor.name|escape}{if $rierAuthor.affiliation} <span>({$rierAuthor.affiliation|escape})</span>{/if}{if !$smarty.foreach.rierAuthors.last}, {/if}
+						<ul class="rier-author-line" role="list">
+							{foreach from=$rierArticle.authors item=rierAuthor}
+								<li class="rier-author-item">
+									<span class="rier-author-name">{$rierAuthor.name|escape}</span>
+									{if $rierAuthor.affiliation}
+										<span class="rier-author-affil">{$rierAuthor.affiliation|escape}</span>
+									{/if}
+								</li>
 							{/foreach}
-						</p>
+						</ul>
 					{/if}
 					{if $rierArticle.abstract}<p class="rier-excerpt">{$rierArticle.abstract|escape}</p>{/if}
 					<p class="rier-meta">

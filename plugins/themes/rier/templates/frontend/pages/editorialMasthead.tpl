@@ -39,8 +39,6 @@
 		</div>
 	</section>
 
-	<p class="rier-editor-note">Les autres personnes affichées ci-dessous sont celles enregistrées pour la revue. Les postes encore vacants restent indiqués par « À compléter ».</p>
-
 	{foreach from=$mastheadRoles item="mastheadRole"}
 		{assign var="rierRoleName" value=$mastheadRole->getLocalizedData('name')}
 		{if $rierRoleName|regex_replace:'/^.*scientifique.*$/i':'__sci__' != '__sci__'}

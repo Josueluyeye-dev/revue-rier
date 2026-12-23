@@ -1707,8 +1707,8 @@ body.rier-body .cmp_breadcrumbs a {
 
 .obj_article_details .row {
 	display: grid;
-	grid-template-columns: minmax(0, 2fr) minmax(240px, 0.8fr);
-	gap: 2.5rem;
+	grid-template-columns: minmax(0, 1.75fr) minmax(260px, 1fr);
+	gap: 2rem 2.25rem;
 	align-items: start;
 }
 
@@ -3825,10 +3825,24 @@ body.rier-body .obj_article_summary .subtitle {
 body.rier-body .rier-summary {
 	margin: 0.45rem 0 0.65rem;
 	color: var(--rier-muted);
+	line-height: 1.55;
+}
+
+body.rier-body .rier-summary--clamp,
+.rier-excerpt {
 	display: -webkit-box;
 	-webkit-line-clamp: 3;
 	-webkit-box-orient: vertical;
 	overflow: hidden;
+}
+
+body.rier-body .rier-summary--clamp p {
+	display: inline;
+	margin: 0;
+}
+
+body.rier-body .rier-summary--clamp p:not(:last-child)::after {
+	content: " ";
 }
 
 .rier-article-list .rier-meta,
@@ -3838,10 +3852,10 @@ body.rier-body .obj_article_summary .authors {
 
 body.rier-body .obj_issue_toc .heading {
 	display: grid;
-	grid-template-columns: 14rem minmax(0, 1fr);
+	grid-template-columns: minmax(10.5rem, 12.5rem) minmax(0, 1fr);
 	grid-template-areas: "cover intro";
-	gap: 1.5rem 2rem;
-	align-items: start;
+	gap: 1.35rem 2.25rem;
+	align-items: center;
 	margin: 0 0 2rem;
 }
 
@@ -4309,5 +4323,132 @@ body.rier-body a.rier-attestation-btn:focus {
 		align-items: stretch;
 		text-align: center;
 	}
+}
+
+/* ——— UX polish (articles, numéros, liste) ——— */
+
+body.rier-body .obj_issue_toc .rier-issue-ident {
+	margin: 0;
+	font-size: 0.82rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #6d5828;
+}
+
+body.rier-body .obj_issue_toc .rier-issue-theme {
+	margin: 0.35rem 0 0;
+	font-family: var(--rier-serif);
+	font-size: 1.2rem;
+	font-weight: 600;
+	line-height: 1.35;
+	color: var(--rier-black);
+}
+
+body.rier-body .obj_issue_toc .rier-issue-intro .description {
+	margin-top: 0.75rem;
+}
+
+body.rier-body .obj_article_details .rier-license-aside .rier-license-badge img {
+	max-width: 88px;
+	height: auto;
+}
+
+body.rier-body .obj_article_details .rier-license-aside .value {
+	font-size: 0.92rem;
+	line-height: 1.45;
+}
+
+body.rier-body .obj_article_details .rier-license-copy {
+	margin: 0 0 0.5rem;
+}
+
+body.rier-body .obj_article_details .rier-license-aside-note {
+	margin: 0.65rem 0 0;
+	font-size: 0.88rem;
+}
+
+body.rier-body .obj_article_details .rier-license-main {
+	margin-top: 1.5rem;
+	padding: 1rem 1.15rem 1.15rem;
+	background: #ffffff;
+	border: 1px solid var(--rier-line);
+	border-top: 2px solid var(--rier-gold);
+	font-size: 0.95rem;
+	line-height: 1.55;
+}
+
+body.rier-body .obj_article_details .rier-license-main .label {
+	margin-bottom: 0.45rem;
+}
+
+body.rier-body .obj_article_details .rier-license-terms p {
+	margin: 0 0 0.65rem;
+}
+
+body.rier-body .obj_article_details .rier-license-terms p:last-child {
+	margin-bottom: 0;
+}
+
+@media (min-width: 901px) {
+	body.rier-body .obj_article_details .entry_details {
+		position: sticky;
+		top: 1rem;
+		align-self: start;
+		max-height: calc(100vh - 2rem);
+		overflow: auto;
+	}
+}
+
+.rier-author-line {
+	list-style: none;
+	margin: 0.4rem 0 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+}
+
+.rier-author-item {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.15rem 0.55rem;
+	align-items: baseline;
+	line-height: 1.4;
+}
+
+.rier-author-name {
+	font-weight: 600;
+	color: var(--rier-black);
+}
+
+.rier-author-affil {
+	flex: 1 1 100%;
+	font-size: 0.9rem;
+	color: var(--rier-muted);
+	padding-left: 0.55rem;
+	border-left: 2px solid var(--rier-line);
+}
+
+@media (min-width: 640px) {
+	.rier-author-affil {
+		flex: 1 1 auto;
+		padding-left: 0;
+		border-left: 0;
+	}
+
+	.rier-author-affil::before {
+		content: "— ";
+		color: var(--rier-muted);
+	}
+}
+
+.cmp_breadcrumbs .current span {
+	display: inline-block;
+	max-width: min(36rem, 72vw);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	vertical-align: bottom;
 }
 

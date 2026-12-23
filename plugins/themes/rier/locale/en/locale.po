@@ -10,3 +10,12 @@ msgstr "RIER"
 
 msgid "plugins.themes.rier.description"
 msgstr "Institutional theme for the Revue internationale des études et de la recherche. Child of the default theme."
+
+msgid "plugins.themes.rier.option.festiveSeason.label"
+msgstr "Year-end festive banner"
+
+msgid "plugins.themes.rier.option.festiveSeason.description"
+msgstr "Shows the interactive homepage banner (bubbles and tree). Off by default for a sober academic look."
+
+msgid "plugins.themes.rier.option.festiveSeason.option"
+msgstr "Enable the festive banner on the homepage"
